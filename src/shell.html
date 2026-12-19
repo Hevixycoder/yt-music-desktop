@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self';">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>YouTube Music Desktop</title>
+  <link rel="stylesheet" href="shell.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-mark"><span></span></div>
+      <div class="brand-copy"><strong>Music</strong><small>DESKTOP</small></div>
+    </div>
+    <div class="nav-controls">
+      <button class="tool" id="back" title="Vissza" aria-label="Vissza">‹</button>
+      <button class="tool" id="forward" title="Előre" aria-label="Előre">›</button>
+      <button class="tool" id="reload" title="Újratöltés" aria-label="Újratöltés">↻</button>
+      <button class="home" id="home"><span class="home-dot"></span> YouTube Music</button>
+    </div>
+    <div class="window-controls">
+      <button id="minimize" title="Kis méret">—</button>
+      <button id="maximize" title="Ablak méretezése">□</button>
+      <button id="close" class="close" title="Bezárás">×</button>
+    </div>
+  </header>
+  <script src="shell.js"></script>
+</body>
+</html>
